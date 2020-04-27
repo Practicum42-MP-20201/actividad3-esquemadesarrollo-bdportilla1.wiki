@@ -1,6 +1,6 @@
 Tema: Sistema de posicionamiento en interiores
 Director: Jorge Cordero
-!https://github.com/Practicum42-MP-20201/actividad3-esquemadesarrollo-etvasquez/blob/master/Esquema%20de%20desarrollo.PNG?raw=true!
+
 
 
 
