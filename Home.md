@@ -1,3 +1,6 @@
-Solución Esquema TT: Sistema de posicionamiento en interiores
+Tema: Sistema de posicionamiento en interiores
+Director: Jorge Cordero
+
+
 
 
